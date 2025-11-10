@@ -1,5 +1,7 @@
 # a
 
+[![smithery badge](https://smithery.ai/badge/@SmartManoj/smithery-sample)](https://smithery.ai/server/@SmartManoj/smithery-sample)
+
 An MCP server built with [Smithery CLI](https://smithery.ai/docs/getting_started/quickstart_build_python)
 
 ## Prerequisites
